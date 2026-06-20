@@ -79,3 +79,16 @@ iOSInjectionProject/
 # JetBrains
 *.iml
 .idea/
+
+# Rust
+rust-core/target/
+
+# Gradle
+kotlin-ui/.gradle/
+kotlin-ui/composeApp/build/
+kotlin-ui/build/
+
+# Native libraries
+*.dylib
+*.so
+*.dll
